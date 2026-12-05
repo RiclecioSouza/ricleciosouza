@@ -1,6 +1,6 @@
 # Riclecio
 
-Desenvolvedor front-end em formação, criando interfaces responsivas com HTML, CSS e JavaScript. Atualmente desenvolvo projetos que exploram experiência de usuário, organização de conteúdo e acessibilidade
+Desenvolvedor front-end em formação, criando interfaces responsivas com HTML, CSS e JavaScript. Atualmente desenvolvo projetos que exploram experiência de usuário, organização de conteúdo e acessibilidade.
 
 <p align="left"> 
     <a href="https://github.com/RiclecioSouza?tab=repositories&sort=stargazers">
