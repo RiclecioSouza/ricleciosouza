@@ -1,6 +1,6 @@
 # Riclecio
 
-Desenvolvedor Front-End em formação, dando os primeiros passos no mundo do Desenvolvimento Web. Atualmente estudando HTML, CSS e JavaScript, com foco em aprender fundamentos sólidos e evoluir na criação de interfaces responsivas e funcionais.
+Desenvolvedor front-end em formação, criando interfaces responsivas com HTML, CSS e JavaScript. Atualmente desenvolvo projetos que exploram experiência de usuário, organização de conteúdo e acessibilidade
 
 <p align="left"> 
     <a href="https://github.com/RiclecioSouza?tab=repositories&sort=stargazers">
